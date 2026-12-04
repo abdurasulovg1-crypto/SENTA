@@ -19,9 +19,6 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Android SDK sozlash
-        uses: android-actions/setup-android@v3
-
       - name: Gradle o'rnatish
         uses: gradle/actions/setup-gradle@v4
         with:
